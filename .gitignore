@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+.streamlit/secrets.toml
+service_account.json
+
+# Cache and temp
+.streamlit/cache/
+.pytest_cache/
+.coverage
+htmlcov/
+*.tmp
+
+# Generated files (keep the folder, ignore contents)
+generated/
+uploads/
+knowledge_base/
+*.json.bak
+
+# Application state (local dev only)
+.assistant_sessions.json
+.app_state.json
+.kilo/
+
+# Large files
+*.tar.gz
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
